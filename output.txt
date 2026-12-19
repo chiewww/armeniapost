@@ -2,7 +2,7 @@ ARMENIAPOST POSTCARD TARIFF MONITOR
 
 Configuration: International / Postcard / Ordinary
 Weight: 10 g
-Checked: 2026-12-18 11:44:51 UTC
+Checked: 2026-12-19 11:12:56 UTC
 
 0 AMD COUNTRIES
 ===============
@@ -139,7 +139,7 @@ ALL POSTCARD TARIFFS
 Մավրիտանիա — 400 AMD
 Մարշալյան կղզիներ — 400 AMD
 Մարոկկո — 400 AMD
-Մարտինիկա — 400 AMD
+Մարտինիկա — N/A
 Մեծ Բրիտանիայի և Հյուսիսային Իռլանդիայի Միացյալ Թագավորություն — 400 AMD
 Մեքսիկա — 400 AMD
 Միկրոնեզիա — 400 AMD
