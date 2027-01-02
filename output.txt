@@ -2,7 +2,7 @@ ARMENIAPOST POSTCARD TARIFF MONITOR
 
 Configuration: International / Postcard / Ordinary
 Weight: 10 g
-Checked: 2027-01-01 14:08:12 UTC
+Checked: 2027-01-02 12:46:46 UTC
 
 0 AMD COUNTRIES
 ===============
